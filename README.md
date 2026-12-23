@@ -49,7 +49,7 @@ The goal is to investigate whether goals are distributed uniformly throughout a 
 
 ## 6. Visualization
 
-![Actual vs Expected Goals](images/goals_comparison (1).png)
+![Actual vs Expected Goals](images/goals_comparison%20(1).png)
 
 ## 7. Project Structure
 
